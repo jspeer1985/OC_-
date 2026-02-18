@@ -1,0 +1,40 @@
+# Environment variables
+.env
+.env.local
+*.env
+*.env.*
+
+# Node modules
+/node_modules
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Hardhat Build Artifacts
+/artifacts
+
+# Hardhat compilation (v2) support directory
+/cache
+
+# Typechain output
+/types
+
+# Hardhat coverage reports
+/coverage
+
+# Rust/Anchor build artifacts
+/target
+
+# Virtual environments
+.venv/
+venv/
+*/venv/
+
+# Audit archives
+*.tar.gz
+
+# Large binary files
+*.so
